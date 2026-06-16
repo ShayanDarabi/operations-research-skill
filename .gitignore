@@ -7,6 +7,3 @@ __pycache__/
 *.pyc
 .DS_Store
 
-# The packaged skill is a build output; attach it to a GitHub Release instead.
-# Comment the next line out if you prefer to commit it directly.
-*.skill
